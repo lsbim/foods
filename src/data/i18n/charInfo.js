@@ -557,7 +557,7 @@ export const charInfo = {
     },
     "두두": {
         names: { ko: "두두", en: "Dudu", 'zh-CN': "嘟嘟", 'zh-TW': "", ja: "" },
-        food: { verylike: ["금탕후루"], like: ["초콜릿 아이스크림"], hate: ["해초 샐러드","호박 스프"] },
+        food: { verylike: ["금탕후루"], like: ["초콜릿 아이스크림"], hate: ["해초 샐러드", "호박 스프"] },
         stats: { default: { grade: 3, type: "활발" } }
     },
     "마리": {
@@ -707,6 +707,11 @@ export const charInfo = {
     "오로라": {
         names: { ko: "오로라", en: "Aurora", 'zh-CN': "欧若拉", 'zh-TW': "", ja: "" },
         food: { verylike: ["레몬차"], like: ["크림 브륄레"], hate: ["우주식량", "해초 샐러드"] },
+        stats: { default: { grade: 3, type: "우울" } }
+    },
+    "머피": {
+        names: { ko: "머피", en: "Murphy", 'zh-CN': "墨菲", 'zh-TW': "", ja: "" },
+        food: { verylike: ["미숫가루"], like: ["코코넛 솔잎죽"], hate: ["비밀의 포도주스", "용족 사탕"] },
         stats: { default: { grade: 3, type: "우울" } }
     },
     "레비": {
