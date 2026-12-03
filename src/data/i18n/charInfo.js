@@ -665,7 +665,7 @@ export const charInfo = {
         }
     },
     "리온": {
-        names: { ko: "리온", en: "Lion", 'zh-CN': "里昂", 'zh-TW': "", ja: "" },
+        names: { ko: "리온", en: "Lion", 'zh-CN': "里昂", 'zh-TW': "", ja: "リオン" },
         food: { verylike: ["만화 고기 구이"], like: ["허니갈릭 살몬"], hate: ["비밀의 포도주스", "우주식량"] },
         stats: { default: { grade: 3, type: "우울" } }
     },
