@@ -42,7 +42,7 @@ export const charInfo = {
         stats: { default: { grade: 3, type: "순수" } }
     },
     "오팔": {
-        names: { ko: "오팔", en: "Opal", 'zh-CN': "欧珀", 'zh-TW': "", ja: "" },
+        names: { ko: "오팔", en: "Opal", 'zh-CN': "欧珀", 'zh-TW': "", ja: "オパール" },
         food: { verylike: ["보석 타르트"], like: ["금탕후루"], hate: ["캔 사료", "코코넛 솔잎죽"] },
         stats: { default: { grade: 3, type: "순수" } }
     },
