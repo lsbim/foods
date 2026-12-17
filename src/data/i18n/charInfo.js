@@ -419,6 +419,11 @@ export const charInfo = {
         food: { verylike: ["비밀의 포도주스"], like: ["금탕후루"], hate: ["우주식량", "유령 푸딩"] },
         stats: { default: { grade: 3, type: "광기" } }
     },
+    "크레페(맛들림)": {
+        names: { ko: "크레페(맛들림)", en: "Crepe", 'zh-CN': "可丽饼(着魔)", 'zh-TW': "", ja: "" },
+        food: { verylike: ["레몬차"], like: ["보석 타르트"], hate: ["만화 고기 구이", "캔 사료"] },
+        stats: { default: { grade: 3, type: "광기" } }
+    },
     "마에스트로 2호": {
         names: { ko: "마에스트로 2호", en: "MaestroMK2", 'zh-CN': "大师2号", 'zh-TW': "", ja: "マエストロMK2" },
         food: { verylike: ["석류석 열매"], like: ["비밀의 포도주스"], hate: ["미숫가루", "유령 푸딩"] },
