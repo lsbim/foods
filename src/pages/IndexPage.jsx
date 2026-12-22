@@ -1,8 +1,9 @@
-import { useState } from "react";
+import { useState, useCallback } from "react";
 import FoodComponent from "../components/food/FoodComponent";
 import FoodFooterPanel from "../components/food/FoodFooterPanel";
 import CharacterSearch from "../layouts/CharacterSearch";
 import Footer from "../layouts/Footer";
+import { useEscapeKey } from "../hooks/useEscapeKey";
 
 const IndexPage = () => {
 
@@ -13,6 +14,9 @@ const IndexPage = () => {
     const [soso, setSoso] = useState([]);
 
     // console.log("target: ", target)
+
+    const handleClosePanel = useCallback(() => setTarget(''), [])
+    useEscapeKey(handleClosePanel);
 
     return (
         <div className="flex justify-center">
@@ -39,6 +43,7 @@ const IndexPage = () => {
                     verylike={verylike}
                     like={like}
                     hate={hate}
+                    onClose={handleClosePanel}
                 />
                 <Footer />
             </div>

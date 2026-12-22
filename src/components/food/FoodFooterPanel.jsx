@@ -4,16 +4,20 @@ import { imagePath } from '../../constants/path';
 import { charInfo } from '../../data/i18n/charInfo';
 import { useLanguage } from '../../util/langUtils';
 import { foodListHeaderColor } from '../../styles/commonStyle';
+import { useTranslation } from 'react-i18next';
 
 const FoodFooterPanel = ({
     target,
     verylike,
     like,
-    hate
+    hate,
+    onClose,
 }) => {
     const { foodGradeMap } = useLanguage();
 
     const isCharacter = target ? Object.hasOwn(charInfo, target) : false;
+    const { i18n } = useTranslation();
+    const closeLabel = i18n.language === 'ko' ? '닫기' : 'Close';
 
     const panelConfig = {
         verylike: {
@@ -41,6 +45,27 @@ const FoodFooterPanel = ({
                     exit={{ opacity: 0, x: 24 }} // 언마운트 직전 행해야 할 값
                     transition={{ duration: 0.25, ease: 'easeOut' }} // 애니메이션 방식
                 >
+                    {/* 닫기 버튼 */}
+                    <button
+                        type="button"
+                        onClick={onClose}
+                        aria-label={closeLabel}
+                        title={closeLabel}
+                        className="absolute top-1.5 right-1.5 z-40 flex items-center justify-center w-8 h-8 rounded-3xl text-gray-500 hover:text-black hover:bg-gray-200 cursor-pointer"
+                    >
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            fill="none"
+                            viewBox="0 0 24 24"
+                            strokeWidth={2}
+                            stroke="currentColor"
+                            className="w-5 h-5"
+                            aria-hidden="true"
+                        >
+                            <path strokeLinecap="round" strokeLinejoin="round" d="M6 18 18 6M6 6l12 12" />
+                        </svg>
+                    </button>
+
                     <div className="flex flex-col lg:flex-row lg:gap-x-4 gap-y-1">
                         {Object.entries(panelConfig).map(([grade, item]) => (
                             <div
