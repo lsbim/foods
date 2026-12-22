@@ -420,7 +420,7 @@ export const charInfo = {
         stats: { default: { grade: 3, type: "광기" } }
     },
     "크레페(맛들림)": {
-        names: { ko: "크레페(맛들림)", en: "Crepe", 'zh-CN': "可丽饼(着魔)", 'zh-TW': "", ja: "" },
+        names: { ko: "크레페(맛들림)", en: "Crepe(Tasteful)", 'zh-CN': "可丽饼(着魔)", 'zh-TW': "", ja: "" },
         food: { verylike: ["레몬차"], like: ["보석 타르트"], hate: ["만화 고기 구이", "캔 사료"] },
         stats: { default: { grade: 3, type: "광기" } }
     },
