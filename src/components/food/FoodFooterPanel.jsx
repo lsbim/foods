@@ -71,7 +71,7 @@ const FoodFooterPanel = ({
                             <div
                                 key={`panel_${grade}`}
                                 className="relative flex gap-[2px]">
-                                {item.data.map(data => {
+                                {[...item.data].sort((a, b) => foodGradeMap[b] - foodGradeMap[a]).map(data => {
 
                                     const plateColor = foodListHeaderColor(foodGradeMap[data]);
 
