@@ -719,6 +719,11 @@ export const charInfo = {
         food: { verylike: ["미숫가루"], like: ["코코넛 솔잎죽"], hate: ["비밀의 포도주스", "용족 사탕"] },
         stats: { default: { grade: 3, type: "우울" } }
     },
+    "아르엘": {
+        names: { ko: "아르엘", en: "Arel", 'zh-CN': "", 'zh-TW': "", ja: "" },
+        food: { verylike: ["따뜻한 아이스 아메리카노"], like: [], hate: ["계피맛 알사탕"] },
+        stats: { default: { grade: 3, type: "우울" } }
+    },
     "레비": {
         names: { ko: "레비", en: "Levi", 'zh-CN': "莱薇", 'zh-TW': "", ja: "レヴィ" },
         food: { verylike: ["캬라멜 팝콘"], like: ["UFC 당근 튀김"], hate: ["크림 브륄레", "코코넛 솔잎죽"] },
