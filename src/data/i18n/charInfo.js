@@ -47,7 +47,7 @@ export const charInfo = {
         stats: { default: { grade: 3, type: "순수" } }
     },
     "란": {
-        names: { ko: "란", en: "Ran", 'zh-CN': "兰", 'zh-TW': "", ja: "" },
+        names: { ko: "란", en: "Ran", 'zh-CN': "兰", 'zh-TW': "", ja: "ラン" },
         food: { verylike: ["비밀의 포도주스"], like: ["계피맛 알사탕"], hate: ["딸기 케이크", "공기 커틀릿"] },
         stats: { default: { grade: 3, type: "순수" } }
     },
