@@ -721,7 +721,7 @@ export const charInfo = {
     },
     "아르엘": {
         names: { ko: "아르엘", en: "Arel", 'zh-CN': "", 'zh-TW': "", ja: "" },
-        food: { verylike: ["따뜻한 아이스 아메리카노"], like: [], hate: ["계피맛 알사탕"] },
+        food: { verylike: ["따뜻한 아이스 아메리카노"], like: ["석류석 열매"], hate: ["계피맛 알사탕", "해초 샐러드"] },
         stats: { default: { grade: 3, type: "우울" } }
     },
     "레비": {
